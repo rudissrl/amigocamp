@@ -1,0 +1,1 @@
+{"name": "Amigo Camp", "short_name": "Amigo Camp", "lang": "es-AR", "start_url": "/amigocamp/", "scope": "/amigocamp/", "display": "standalone", "background_color": "#FFC917", "theme_color": "#FFC917", "icons": [{"src": "/amigocamp/icono-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/amigocamp/icono-512.png", "sizes": "512x512", "type": "image/png"}]}
